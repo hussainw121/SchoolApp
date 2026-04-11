@@ -1,50 +1,51 @@
-# Welcome to your Expo app 👋
+﻿# SchoolApp
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+SchoolApp is an Expo-based productivity application designed to support students with task management, revision tracking, and focused study sessions. It uses Expo Router and React Native components to deliver a clean mobile experience on Android, iOS, and web.
 
-## Get started
+## Key features
 
-1. Install dependencies
+- Tab-based navigation for core workflow areas: Home, Tasks, Timer, and Profile.
+- Task management with add/delete/complete controls and persistent storage.
+- Revision timer with break settings, custom presets, and streak tracking.
+- Profile dashboard with XP progress, achievement status, and subject tracking.
+- Data persistence using AsyncStorage to retain user progress across sessions.
+
+## Project structure
+
+- `app/`: Main application routes and screens.
+- `app/(tabs)/`: Tabbed interface screens for the app.
+- `components/`: Reusable UI components such as tasks and XP progress bars.
+- `assets/`: Fonts, icons, and image assets for the app.
+- `scripts/reset-project.js`: Reset utility for restoring starter structure.
+
+## Installation
+
+1. Install dependencies:
 
    ```bash
    npm install
    ```
 
-2. Start the app
+2. Start the Expo development server:
 
    ```bash
-    npx expo start
+   npx expo start
    ```
 
-In the output, you'll find options to open the app in a
+3. Open the app on a device or simulator via the Expo CLI options.
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+## Available scripts
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+- `npm start`: Launch the Expo development server.
+- `npm run android`: Run the app on an Android device or emulator.
+- `npm run ios`: Run the app on an iOS simulator.
+- `npm run web`: Run the app in a browser.
+- `npm test`: Run Jest tests.
+- `npm run lint`: Run Expo lint checks.
+- `npm run reset-project`: Reset the starter project structure.
 
-## Get a fresh project
+## Notes
 
-When you're ready, run:
-
-```bash
-npm run reset-project
-```
-
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+- The app is built with Expo SDK 52 and React Native 0.76.
+- Persistent application state is managed with `@react-native-async-storage/async-storage`.
+- The current implementation focuses on student productivity workflows and can be extended with additional subject analytics or calendar integration.
